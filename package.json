@@ -1,0 +1,10 @@
+{
+  "name": "droxt1-profile",
+  "private": true,
+  "type": "module",
+  "description": "Builds the SVG art for the Droxt1 GitHub profile README",
+  "devDependencies": {
+    "marked": "^15.0.12",
+    "opentype.js": "^1.3.4"
+  }
+}
